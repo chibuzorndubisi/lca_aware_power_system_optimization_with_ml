@@ -1,9 +1,7 @@
-\# Data sources
-
+# Data sources
 
 
 Unmodified except for renaming.
-
 
 
 | File | Original name | Source / URL | Licence |
